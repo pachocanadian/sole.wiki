@@ -1,0 +1,1 @@
+[Dump philosophy content here]
