@@ -7,12 +7,18 @@ A simulator is made up of four main classes:
 
 ## Building
 
+| Attribute | Description |
+| --------- | ----------- |
+| ``id`` | string, system generated and guaranteed unique |
+| ``label`` | string, friendly description of object |
+
 * A building contains Elevators and Floors.
 
 ## Floor
 
 | Attribute | Description |
 | --------- | ----------- |
+| ``id`` | string, system generated and guaranteed unique |
 | ``label`` | string, friendly description of object |
 | ``height`` | float, in metres; overall height of object |
 | ``elevation_bottom`` | float, in metres; elevation of bottom-most point of object |
