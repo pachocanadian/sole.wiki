@@ -11,7 +11,11 @@ A simulator is made up of four main classes:
 
 ## Floor
 
-* * A floor has a height
+| Attribute | Description |
+| --------- | ----------- |
+| ``Height`` | in metres |
+
+* A floor has a height
 * A floor has a top and bottom elevation height
 * A floor contains People
 
