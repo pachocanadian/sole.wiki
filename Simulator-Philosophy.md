@@ -13,10 +13,11 @@ A simulator is made up of four main classes:
 
 | Attribute | Description |
 | --------- | ----------- |
-| ``Height`` | in metres |
+| ``label`` | string, friendly description of object |
+| ``height`` | float, in metres; overall height of object |
+| ``elevation_bottom`` | float, in metres; elevation of bottom-most point of object |
+| ``elevation_top`` | float, in metres; elevation of bottom-most point of object |
 
-* A floor has a height
-* A floor has a top and bottom elevation height
 * A floor contains People
 
 ## Elevator
