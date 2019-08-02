@@ -23,4 +23,6 @@ A simulator is made up of four main classes:
 * An elevator has a velocity
 * An elevator connects a non-empty list of at least two floors
 
-...
+## Person
+
+* A person ...
