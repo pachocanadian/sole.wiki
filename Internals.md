@@ -51,3 +51,21 @@ A simulator is made up of four main classes:
 | ``label`` | string, friendly description of object |
 | ``height`` | float, in metres; overall height of object |
 | ``location`` | string, references the id of the floor/elevator that the person is contained within |
+
+## SOLE
+
+The base module for SOLE provides three functions to help support:
+
+* ``timestamp()`` - this returns a time/date string in an appropriate format. Presently "YYYY-mm-dd HH:MM:SS"
+* ``log(message,severity=4)`` - this takes the action of logging information. At present this logs everything to console.
+* ``new_id(class="UnspecifiedClass")`` - returns a unique ID for the specific object of type class
+
+These modules can be overridden if desired. For example, to make SOLE use UUID's for the base object id's:
+
+```
+import uuid
+def new_id(baseclass='UnspecifiedClass'):
+    return uuid.uuid4()
+```
+
+Which then results in ids like "4d9c4052-c83e-4ee7-b7c4-4b0b86a6db77" as opposed to "BF-00001"
