@@ -57,10 +57,10 @@ A simulator is made up of four main classes:
 The base module for SOLE provides three functions to help support:
 
 * ``timestamp()`` - this returns a time/date string in an appropriate format. Presently "YYYY-mm-dd HH:MM:SS"
-* ``log(message,severity=4)`` - this takes the action of logging information. At present this logs everything to console.
+* ``log(message,severity=SOLE.LOG_NOTICE)`` - this takes the action of logging information. At present this logs everything to console.
 * ``new_id(class="UnspecifiedClass")`` - returns a unique ID for the specific object of type class
 
-These modules can be overridden if desired. For example, to make SOLE use UUID's for the base object id's:
+These functions can be overridden if desired. For example, to make SOLE use UUID's for the base object id's:
 
 ```
 import uuid
@@ -69,3 +69,20 @@ def new_id(baseclass='UnspecifiedClass'):
 ```
 
 Which then results in ids like "4d9c4052-c83e-4ee7-b7c4-4b0b86a6db77" as opposed to "BF-00001"
+
+SOLE also provides a number of variables and constants to support simulator operations:
+
+| Attribute | Description |
+| --------- | ----------- |
+| ``current_tick`` | positive integer, indicating what unit of time we are currently on |
+| ``tick_ratio_to_real_time`` | positive float, indicating ratio of tick to real world seconds |
+| ``LOG_DEBUG`` | constant integer, used for indicating log severity |
+| ``LOG_INFO`` | constant integer, used for indicating log severity |
+| ``LOG_NOTICE`` | constant integer, used for indicating log severity |
+| ``LOG_WARNING`` | constant integer, used for indicating log severity |
+| ``LOG_ERR`` | constant integer, used for indicating log severity |
+| ``LOG_CRIT`` | constant integer, used for indicating log severity |
+| ``LOG_ALERT`` | constant integer, used for indicating log severity |
+| ``LOG_EMERG`` | constant integer, used for indicating log severity |
+| ``verbosity`` | integer, the current level of log output which is an OR'd combination of the log levels |
+
