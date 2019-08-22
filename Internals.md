@@ -29,6 +29,8 @@ A simulator is made up of four main classes:
 | ``elevation_top`` | float, in metres; elevation of top-most point of object |
 | ``carrying`` | list of BasePerson-capable objects |
 
+* Add building reference
+
 ## Elevator
 
 | Attribute | Description |
@@ -42,6 +44,7 @@ A simulator is made up of four main classes:
 | ``maximum_down_speed`` | unsigned float, in metres/second; indicates maximum absolute speed downwards |
 | ``destination_floor`` | string, references a floor ``id`` |
 | ``carrying`` | list of BasePerson-capable objects |
+| ``floor_requests`` | list of strings, referencing floor ``id`` to travel to in sequence |
 | ``building`` | BaseBuilding-capable object which elevator is contained within |
 
 * An elevator connects a non-empty list of at least two floors
@@ -54,6 +57,8 @@ A simulator is made up of four main classes:
 | ``label`` | string, friendly description of object |
 | ``height`` | float, in metres; overall height of object |
 | ``location`` | string, references the id of the floor/elevator that the person is contained within |
+
+* Add building reference
 
 ## SOLE
 
