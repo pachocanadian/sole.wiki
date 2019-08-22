@@ -26,7 +26,7 @@ A simulator is made up of four main classes:
 | ``label`` | string, friendly description of object |
 | ``height`` | float, in metres; overall height of object |
 | ``elevation`` | float, in metres; elevation of bottom-most point of object |
-| ``elevation_top`` | float, in metres; elevation of bottom-most point of object |
+| ``elevation_top`` | float, in metres; elevation of top-most point of object |
 | ``carrying`` | list of BasePerson-capable objects |
 
 ## Elevator
