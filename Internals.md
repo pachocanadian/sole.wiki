@@ -11,6 +11,7 @@ A simulator is made up of four main classes:
 | --------- | ----------- |
 | ``id`` | string, system generated and guaranteed unique |
 | ``label`` | string, friendly description of object |
+| ``height`` | float, overall building height |
 | ``floors`` | list of BaseFloor-capable objects |
 | ``elevators`` | list of BaseElevator-capable objects |
 | ``elevation_of(id)`` | float, returns height of the associated `id` |
