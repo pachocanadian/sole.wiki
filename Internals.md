@@ -14,6 +14,8 @@ A simulator is made up of four main classes:
 | ``floors`` | list of BaseFloor-capable objects |
 | ``elevator`` | list of BaseElevator-capable objects |
 | ``elevation_of(id)`` | float, returns height of the associated `id` |
+| ``at_elevation(height)`` | string, returns id of the floor at associated height |
+| ``ref_to(id)`` | object, gives an object reference for the given id |
 
 ## Floor
 
