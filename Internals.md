@@ -55,9 +55,8 @@ A simulator is made up of four main classes:
 | ``id`` | string, system generated and guaranteed unique |
 | ``label`` | string, friendly description of object |
 | ``height`` | float, in metres; overall height of object |
-| ``location`` | string, references the id of the floor/elevator that the person is contained within |
-
-* Add building reference
+| ``location`` | object, references the BaseFloor/BaseElevator-capable object that the person is contained within |
+| ``building`` | BaseBuilding-capable object which person is contained within |
 
 ## SOLE
 
