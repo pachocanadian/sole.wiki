@@ -57,6 +57,7 @@ A simulator is made up of four main classes:
 | ``height`` | float, in metres; overall height of object |
 | ``location`` | object, references the BaseFloor/BaseElevator-capable object that the person is contained within |
 | ``building`` | BaseBuilding-capable object which person is contained within |
+| ``destination`` | a reference to the BaseFloor destination for the person |
 
 ## SOLE
 
