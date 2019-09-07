@@ -8,7 +8,9 @@ This person lives in the building. They move in and out at more or less random t
 ### The Crazy Live-At-Work Obsessive
 This person lives in the same building they work. They either love work so much they don't want to leave, or are a typical Software Engineer.
 
-## Emotion Category
+---------------------
+
+## Emotional States and Internal Thoughts
 
 ### Happy
 
