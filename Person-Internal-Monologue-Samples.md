@@ -1,3 +1,13 @@
+## Narratives:
+### The Hard Worker
+The person is an employee and uses the building as a workplace. They enter the building at 8:50 am and leave at 5 pm.
+
+### The Resident
+This person lives in the building. They move in and out at more or less random times.
+
+### The Crazy Live-At-Work Obsessive
+This person lives in the same building they work. They either love work so much they don't want to leave, or are a typical Software Engineer.
+
 ## Emotion Category
 
 ### Happy
