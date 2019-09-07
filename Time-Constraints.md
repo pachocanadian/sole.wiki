@@ -1,7 +1,7 @@
 # Definition of timescales for simulation
 
 ## Elevator timescales assuming real world physics
-Will need algorithm to calculate based on 2D motion and figure out when it accelerate and decelerate based on distance and velocity.
+Will need algorithm to calculate based on 2D motion and figure out when to accelerate and decelerate based on distance and velocity.
 
 * Acceleration: 1 m/s (for comfort of occupants)
 * Average velocity: 2 m/s
@@ -11,7 +11,7 @@ Will need algorithm to calculate based on 2D motion and figure out when it accel
 * Doors closed, wait time before move: 1 s
 * Time to enter: 3 s
 
-## Elevator timescales assuming instant acceleration.
+## Elevator timescales assuming instant acceleration
 
 * Acceleration: 1 m/s (for comfort of occupants)
 * Movement velocity: 2 m/s
