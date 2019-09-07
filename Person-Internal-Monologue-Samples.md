@@ -2,7 +2,7 @@
 
 ### Happy
 
-*"What a great day to be alive!"
+* What a great day to be alive!
 *"I love elevators! Imagine having to take the stairs..."
 *"Stairs used to be cutting edge science. Thank goodness we've progressed since then!"
 *"[Person name] won't get to tell me I'm late today!"
