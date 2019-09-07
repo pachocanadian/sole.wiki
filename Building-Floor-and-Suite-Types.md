@@ -4,15 +4,15 @@
 
 # Floor Types
 ## Residential Floors
-* Floors can contain one or more residential suites
-* Floor capacity defined by dimensions: randomly generated within reasonable bounds (10x10 m up to 100x100 m)
-* Suites fit until leftover space insufficient to fit suite. Leftover space assumed to be hallway/utility space
+* Floors can contain one or more residential suites.
+* Floor capacity defined by dimensions: randomly generated within reasonable bounds (10x10 m up to 100x100 m).
+* Suites fit until leftover space insufficient to fit suite. Leftover space assumed to be hallway/utility space.
 * People can be created in Residential floors to simulate them already living there. People can enter the building to reach this floor type. People can leave this floor type.
 
 ## Commercial Floors
-* Floors can contain one or more office/IT/business spaces
-* Floor capacity defined by dimensions: randomly generated within reasonable bounds (100 m^2 up to 10,000 m^2)
-* Suites fit until leftover space insufficient to fit suite. Leftover space assumed to be hallway/utility space
+* Floors can contain one or more office/IT/business spaces.
+* Floor capacity defined by dimensions: randomly generated within reasonable bounds (100 m^2 up to 10,000 m^2).
+* Suites fit until leftover space insufficient to fit suite. Leftover space assumed to be hallway/utility space.
 * People CANNOT be created on a commercial floor during the day or mid simulation. People must enter the building or be created in a Residential floor and move to a commercial floor at the start of simulations/days.
 
 
