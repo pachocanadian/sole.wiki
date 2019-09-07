@@ -1,6 +1,7 @@
 ## Emotion Category
 
 ### Happy
+
 *"What a great day to be alive!"
 *"I love elevators! Imagine having to take the stairs..."
 *"Stairs used to be cutting edge science. Thank goodness we've progressed since then!"
@@ -11,6 +12,7 @@
 
 
 ### Neutral
+
 *"I better get a move on."
 *"Another day, another rat race lap."
 *"[Person name] will hopefully be ready by the time I get [home/to work]."
@@ -20,6 +22,7 @@
 *"Another day, another coffee."
 
 ### Unhappy
+
 *"This is taking forever."
 *"I'm going to be late thanks to this elevator!"
 *"I hate waiting around like this."
