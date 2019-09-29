@@ -10,7 +10,7 @@ Will need algorithm to calculate based on 2D motion and figure out when to accel
 | Average elevator travel time between floors | time_move_to_floor | 1.25 s |
 | Door open time | time_door_open | 2 s |
 | Door close time | time_door_close | 2 s |
-| Wait time with doors open | door_wait_time | 5 s |
+| Wait time with doors open | time_doors_open | 5 s |
 | Doors closed, wait time before move | time_elevator_idle | 1 s |
 | Time to enter | time_enter_elevator | 3 s |
 
@@ -19,7 +19,7 @@ Will need algorithm to calculate based on 2D motion and figure out when to accel
 | Descriptive name | Variable name | Constant |
 |------------------|---------------|--------- |
 | Acceleration | acceleration | 1 m/s^2 |
-| Movement velocity | average_velocity | 2 m/s |
+| Movement velocity | velocity | 2 m/s |
 | Elevator travel time between floors | time_move_to_floor | 1.25 s |
 | Door open time | time_door_open | 2 s |
 | Door close time | time_door_close | 2 s |
