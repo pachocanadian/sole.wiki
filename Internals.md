@@ -48,6 +48,14 @@ A simulator is made up of four main classes:
 
 * An elevator connects a non-empty list of at least two floors
 
+### Elevator State List
+| State | Description |
+| --------- | ----------- |
+| Waiting | Elevator is idle |
+| Loading | People are getting on elevator |
+| Moving | Elevator is on its way to a destination floor |
+| Unloading | People are getting off elevator |
+
 ## Person
 
 | Attribute | Description |
@@ -58,6 +66,15 @@ A simulator is made up of four main classes:
 | ``location`` | object, references the BaseFloor/BaseElevator-capable object that the person is contained within |
 | ``building`` | BaseBuilding-capable object which person is contained within |
 | ``destination`` | a reference to the BaseFloor destination for the person |
+
+### Person State List
+| State | Description |
+| --------- | ----------- |
+| Idle | Person is not interacting with elevators |
+| Requesting | Person is requesting an elevator |
+| Entering | Person is entering an elevator |
+| Aboard | Person is aboard an elevator |
+| Leaving | Person is unloading from an elevator |
 
 ## SOLE
 
