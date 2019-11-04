@@ -101,7 +101,7 @@ SOLE also provides a number of variables and constants to support simulator oper
 ### Elevator State List
 | State | Description |
 | --------- | ----------- |
-| Waiting | Elevator is idle |
+| Idle | Elevator is idle |
 | Loading | People are getting on elevator |
 | Moving | Elevator is on its way to a destination floor |
 | Unloading | People are getting off elevator |
